@@ -1,0 +1,11 @@
+{
+    "export_mwh": 109.19395649798658,
+    "tokens": 109193,
+    "token_price_zar": 1.23,
+    "season": "Summer",
+    "tariff_categories": [
+        "Standard",
+        "Peak",
+        "Off-Peak"
+    ]
+}

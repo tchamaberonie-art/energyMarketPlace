@@ -1,0 +1,7 @@
+Energy Purchase Receipt
+Date: 2025-10-22 00:50:32
+Buyer Phone: +27743327916
+Energy Bought: 100 kWh
+Cost: R100.00
+Transaction Hash: 87650fcc1c10ee940f7abce265cc0bfd9993e17990ffea7d94c1ae052214fda7
+Status: Successful
